@@ -1,4 +1,4 @@
-﻿* {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -67,8 +67,13 @@ body {
 }
 
 @keyframes flowerDrift {
-    0% { background-position: 0% bottom; }
-    100% { background-position: 200% bottom; }
+    0% {
+        background-position: 0% bottom;
+    }
+
+    100% {
+        background-position: 200% bottom;
+    }
 }
 
 /* Stage Management */
@@ -106,8 +111,15 @@ body {
 }
 
 @keyframes heartFloat {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-12px); }
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
 }
 
 .heart-lock {
@@ -117,15 +129,15 @@ body {
     background: linear-gradient(145deg, #ff76a9 0%, #ff4d7a 50%, #ff85b3 100%);
     border-radius: 50% 50% 45% 45% / 55% 55% 40% 40%;
     transform: rotate(45deg);
-    box-shadow: 0 22px 42px rgba(190, 50, 90, 0.4), inset 0 -10px 0 rgba(0,0,0,0.08), inset 0 14px 28px rgba(255,255,240,0.5);
+    box-shadow: 0 22px 42px rgba(190, 50, 90, 0.4), inset 0 -10px 0 rgba(0, 0, 0, 0.08), inset 0 14px 28px rgba(255, 255, 240, 0.5);
 }
 
 .heart-inner {
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    background: radial-gradient(circle at top, rgba(255,255,255,0.55), transparent 55%),
-                linear-gradient(180deg, rgba(255,255,255,0.15), transparent 60%);
+    background: radial-gradient(circle at top, rgba(255, 255, 255, 0.55), transparent 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.15), transparent 60%);
     pointer-events: none;
 }
 
@@ -140,7 +152,7 @@ body {
     border-bottom: none;
     border-radius: 64px 64px 0 0;
     background: linear-gradient(120deg, #fefefe 0%, #eaeef2 50%, #ffffff 100%);
-    box-shadow: 0 -8px 14px rgba(0,0,0,0.08);
+    box-shadow: 0 -8px 14px rgba(0, 0, 0, 0.08);
     z-index: 25;
 }
 
@@ -176,7 +188,7 @@ body {
     font-weight: 600;
     color: #b33b62;
     margin-bottom: 1rem;
-    background: rgba(255,230,235,0.5);
+    background: rgba(255, 230, 235, 0.5);
     display: inline-block;
     padding: 0 0.75rem;
     border-radius: 40px;
@@ -198,10 +210,11 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 5px;
-    box-shadow: 0 5px 10px rgba(0,0,0,0.06);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.06);
 }
 
-.step-up, .step-down {
+.step-up,
+.step-down {
     background: #fff0f3;
     border: none;
     width: 30px;
@@ -214,7 +227,8 @@ body {
     transition: all 0.2s ease;
 }
 
-.step-up:hover, .step-down:hover {
+.step-up:hover,
+.step-down:hover {
     background: #ffe0e8;
     transform: scale(1.08);
 }
@@ -253,7 +267,7 @@ body {
 .hint-text {
     margin-top: 1rem;
     font-size: 0.7rem;
-    color: rgba(255,255,255,0.8);
+    color: rgba(255, 255, 255, 0.8);
 }
 
 /* Heart Shake Animation */
@@ -262,9 +276,19 @@ body {
 }
 
 @keyframes heartShake {
-    0%, 100% { transform: translateX(0) rotate(45deg); }
-    25% { transform: translateX(8px) rotate(47deg); }
-    75% { transform: translateX(-8px) rotate(43deg); }
+
+    0%,
+    100% {
+        transform: translateX(0) rotate(45deg);
+    }
+
+    25% {
+        transform: translateX(8px) rotate(47deg);
+    }
+
+    75% {
+        transform: translateX(-8px) rotate(43deg);
+    }
 }
 
 /* Heart Split Animation */
@@ -273,9 +297,20 @@ body {
 }
 
 @keyframes heartSplit {
-    0% { transform: rotate(45deg) scale(1); opacity: 1; }
-    50% { transform: rotate(45deg) scale(1.5); opacity: 0.8; }
-    100% { transform: rotate(45deg) scale(5); opacity: 0; }
+    0% {
+        transform: rotate(45deg) scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: rotate(45deg) scale(1.5);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: rotate(45deg) scale(5);
+        opacity: 0;
+    }
 }
 
 /* ========== STAGE 2: ENVELOPE ========== */
@@ -331,7 +366,7 @@ body {
     transform: rotateX(0deg);
     transition: transform 0.55s ease;
     cursor: pointer;
-    border-bottom: 1px solid rgba(255,255,255,0.8);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.8);
     box-shadow: 0 10px 20px rgba(190, 58, 108, 0.14);
 }
 
@@ -343,7 +378,7 @@ body {
     transform: translateX(-50%);
     width: 60%;
     height: 18px;
-    background: rgba(255,255,255,0.5);
+    background: rgba(255, 255, 255, 0.5);
     border-radius: 999px;
 }
 
@@ -364,8 +399,15 @@ body {
 }
 
 @keyframes pulse {
-    0%, 100% { opacity: 0.6; }
-    50% { opacity: 1; }
+
+    0%,
+    100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
 }
 
 /* ========== STAGE 3: LETTER ========== */
@@ -379,7 +421,7 @@ body {
     background: #fffef7;
     border-radius: 8px;
     padding: 2rem;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.15), inset 0 1px 0 rgba(255,255,255,0.8);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.8);
     transform: translateY(30px);
     opacity: 0;
 }
@@ -389,8 +431,15 @@ body {
 }
 
 @keyframes letterSlide {
-    0% { transform: translateY(50px); opacity: 0; }
-    100% { transform: translateY(0); opacity: 1; }
+    0% {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
 
 .letter-content {
@@ -559,9 +608,9 @@ body {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.3);
+    background: rgba(255, 255, 255, 0.3);
     backdrop-filter: blur(8px);
-    border: 1px solid rgba(255,255,255,0.4);
+    border: 1px solid rgba(255, 255, 255, 0.4);
     color: #d87093;
     font-size: 1.2rem;
     cursor: pointer;
@@ -570,21 +619,51 @@ body {
 }
 
 .music-toggle:hover {
-    background: rgba(255,255,255,0.5);
+    background: rgba(255, 255, 255, 0.5);
     transform: scale(1.05);
 }
 
 /* Responsive */
 @media (max-width: 960px) {
-    .heart-lock { width: 340px; height: 310px; }
-    .pin-glass-panel { width: 230px; padding: 1rem; }
-    .pin-unit { width: 52px; }
-    .digit-value { font-size: 1.9rem; }
-    .envelope { width: 300px; height: 220px; }
-    .gallery-container { width: 98%; padding: 2.5rem 1.5rem 2rem; }
-    .gallery-title { font-size: 2.1rem; }
-    .masonry-grid { gap: 1.25rem; }
-    .replay-btn { padding: 12px 28px; }
+    .heart-lock {
+        width: 340px;
+        height: 310px;
+    }
+
+    .pin-glass-panel {
+        width: 230px;
+        padding: 1rem;
+    }
+
+    .pin-unit {
+        width: 52px;
+    }
+
+    .digit-value {
+        font-size: 1.9rem;
+    }
+
+    .envelope {
+        width: 300px;
+        height: 220px;
+    }
+
+    .gallery-container {
+        width: 98%;
+        padding: 2.5rem 1.5rem 2rem;
+    }
+
+    .gallery-title {
+        font-size: 2.1rem;
+    }
+
+    .masonry-grid {
+        gap: 1.25rem;
+    }
+
+    .replay-btn {
+        padding: 12px 28px;
+    }
 }
 
 @media (max-width: 720px) {
@@ -593,21 +672,75 @@ body {
         padding-top: 1.3rem;
         padding-bottom: 1.3rem;
     }
-    .heart-lock { width: 300px; height: 270px; }
-    .pin-glass-panel { width: 210px; padding: 0.95rem; }
-    .pin-row { gap: 0.4rem; }
-    .pin-unit { width: 48px; padding: 6px 0; }
-    .digit-value { font-size: 1.65rem; min-width: 44px; }
-    .enter-love-btn { padding: 10px 24px; font-size: 0.95rem; }
-    .envelope { width: 260px; height: 190px; }
-    .gallery-container { width: 100%; padding: 2rem 1rem 1.5rem; }
-    .gallery-title { font-size: 2rem; }
-    .gallery-subtitle { font-size: 0.95rem; }
-    .masonry-grid { grid-template-columns: 1fr; gap: 1rem; }
-    .polaroid-card { padding: 1rem; }
-    .polaroid-caption { font-size: 1rem; }
-    .polaroid-desc { font-size: 0.9rem; }
-    .replay-btn { width: 100%; padding: 14px 0; }
+
+    .heart-lock {
+        width: 300px;
+        height: 270px;
+    }
+
+    .pin-glass-panel {
+        width: 210px;
+        padding: 0.95rem;
+    }
+
+    .pin-row {
+        gap: 0.4rem;
+    }
+
+    .pin-unit {
+        width: 48px;
+        padding: 6px 0;
+    }
+
+    .digit-value {
+        font-size: 1.65rem;
+        min-width: 44px;
+    }
+
+    .enter-love-btn {
+        padding: 10px 24px;
+        font-size: 0.95rem;
+    }
+
+    .envelope {
+        width: 260px;
+        height: 190px;
+    }
+
+    .gallery-container {
+        width: 100%;
+        padding: 2rem 1rem 1.5rem;
+    }
+
+    .gallery-title {
+        font-size: 2rem;
+    }
+
+    .gallery-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .masonry-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .polaroid-card {
+        padding: 1rem;
+    }
+
+    .polaroid-caption {
+        font-size: 1rem;
+    }
+
+    .polaroid-desc {
+        font-size: 0.9rem;
+    }
+
+    .replay-btn {
+        width: 100%;
+        padding: 14px 0;
+    }
 }
 
 @media (max-width: 520px) {
@@ -616,22 +749,106 @@ body {
         padding-top: 1rem;
         padding-bottom: 1rem;
     }
-    .heart-lock { width: 270px; height: 245px; }
-    .pin-glass-panel { width: 190px; padding: 0.85rem; }
-    .pin-row { gap: 0.35rem; }
-    .pin-unit { width: 44px; padding: 5px 0; }
-    .digit-value { font-size: 1.4rem; min-width: 40px; }
-    .enter-love-btn { padding: 10px 22px; font-size: 0.9rem; }
-    .envelope { width: 240px; height: 175px; }
-    .gallery-container { width: 100%; padding: 1.75rem 0.85rem 1.25rem; border-radius: 26px; }
-    .gallery-title { font-size: 1.75rem; }
-    .gallery-divider { width: 55px; }
-    .gallery-subtitle { font-size: 0.92rem; }
-    .masonry-grid { grid-template-columns: 1fr; gap: 1rem; }
-    .polaroid-card { padding: 1rem; border-radius: 24px; }
-    .polaroid-image { padding: 0.75rem; }
-    .polaroid-caption { font-size: 0.98rem; }
-    .polaroid-desc { font-size: 0.88rem; }
-    .replay-btn { width: 100%; padding: 14px 0; }
-    .music-toggle { bottom: 16px; right: 12px; width: 40px; height: 40px; }
+
+    .heart-lock {
+        width: 250px;
+        height: 225px;
+    }
+
+    .pin-glass-panel {
+        width: 170px;
+        padding: 0.7rem 0.8rem;
+    }
+
+    .cute-label {
+        font-size: 0.95rem;
+    }
+
+    .pin-row {
+        gap: 0.3rem;
+        margin: 0.8rem 0 0.9rem;
+    }
+
+    .pin-unit {
+        width: 40px;
+        padding: 4px 0;
+    }
+
+    .digit-value {
+        font-size: 1.2rem;
+        min-width: 36px;
+    }
+
+    .step-up,
+    .step-down {
+        width: 26px;
+        height: 24px;
+        font-size: 0.9rem;
+    }
+
+    .enter-love-btn {
+        padding: 9px 20px;
+        font-size: 0.88rem;
+    }
+
+    .hint-text {
+        font-size: 0.65rem;
+    }
+
+    .envelope {
+        width: 240px;
+        height: 175px;
+    }
+
+    .gallery-container {
+        width: 100%;
+        padding: 1.75rem 0.85rem 1.25rem;
+        border-radius: 26px;
+    }
+
+    .gallery-title {
+        font-size: 1.75rem;
+    }
+
+    .gallery-divider {
+        width: 55px;
+    }
+
+    .gallery-subtitle {
+        font-size: 0.92rem;
+    }
+
+    .masonry-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .polaroid-card {
+        padding: 1rem;
+        border-radius: 24px;
+    }
+
+    .polaroid-image {
+        padding: 0.75rem;
+    }
+
+    .polaroid-caption {
+        font-size: 0.98rem;
+    }
+
+    .polaroid-desc {
+        font-size: 0.88rem;
+    }
+
+    .replay-btn {
+        width: 100%;
+        padding: 14px 0;
+    }
+
+    .music-toggle {
+        bottom: 16px;
+        right: 12px;
+        width: 40px;
+        height: 40px;
+    }
 }
