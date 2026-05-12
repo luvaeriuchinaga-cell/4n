@@ -668,9 +668,19 @@ body {
 
 @media (max-width: 720px) {
     .stage {
+        justify-content: center;
         align-items: flex-start;
-        padding-top: 1.3rem;
+        padding-top: 2rem;
         padding-bottom: 1.3rem;
+    }
+
+    #stage-lock,
+    #stage-envelope,
+    #stage-letter {
+        align-items: center;
+        justify-content: center;
+        padding-top: 0;
+        padding-bottom: 0;
     }
 
     .heart-lock {
@@ -745,9 +755,19 @@ body {
 
 @media (max-width: 520px) {
     .stage {
+        justify-content: center;
         align-items: flex-start;
-        padding-top: 1rem;
+        padding-top: 2rem;
         padding-bottom: 1rem;
+    }
+
+    #stage-lock,
+    #stage-envelope,
+    #stage-letter {
+        align-items: center;
+        justify-content: center;
+        padding-top: 0;
+        padding-bottom: 0;
     }
 
     .heart-lock {
