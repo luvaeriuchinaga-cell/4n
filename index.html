@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Our Future | Ethereal Love Lock Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating Particles Container -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- Floral Base Layer (Baby's Breath) -->
+    <div class="floral-base" id="floralBase">
+        <div class="flower-layer"></div>
+        <div class="flower-layer flower-layer-back"></div>
+    </div>
+
+    <!-- Main Application Container -->
+    <main id="app">
+        <!-- STAGE 1: THE HEART LOCK -->
+        <section id="stage-lock" class="stage active" data-stage="lock">
+            <div class="heart-lock-container">
+                <div class="heart-wrapper" id="heartWrapper">
+                    <div class="heart-lock" id="heartLock">
+                        <div class="shackle-handle"></div>
+                        <div class="heart-inner"></div>
+                        <div class="pin-glass-panel">
+                            <div class="cute-label">our secret code</div>
+                            <div class="pin-row" id="pinRow"></div>
+                            <button class="enter-love-btn" id="enterButton">ENTER</button>
+                            <div class="hint-text">4-digit love code</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STAGE 2: THE ENVELOPE -->
+        <section id="stage-envelope" class="stage" data-stage="envelope">
+            <div class="envelope-container">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body">
+                        <div class="envelope-pocket"></div>
+                    </div>
+                </div>
+                <p class="envelope-hint"> tap to open </p>
+            </div>
+        </section>
+
+        <!-- STAGE 3: THE LETTER REVEAL -->
+        <section id="stage-letter" class="stage" data-stage="letter">
+            <div class="letter-container">
+                <div class="letter-paper" id="letterPaper">
+                    <div class="letter-content">
+                        <div class="letter-decoration">💌</div>
+                        <h3 class="letter-greeting">My Dearest Love,</h3>
+                        <div class="letter-message" id="letterMessage"></div>
+                        <div class="letter-signature">Yours forever, ❤️</div>
+                    </div>
+                </div>
+                <button class="continue-btn" id="continueBtn">continue our journey →</button>
+            </div>
+        </section>
+
+        <!-- STAGE 6: FUTURE PLANS GALLERY -->
+        <section id="stage-gallery" class="stage" data-stage="gallery">
+            <div class="gallery-container">
+                <header class="gallery-header">
+                    <h1 class="gallery-title">Maybe a little peek at our future?</h1>
+                    <div class="gallery-divider"></div>
+                    <p class="gallery-subtitle">Things/Moments to do together</p>
+                </header>
+
+                <div class="masonry-grid" id="masonryGrid">
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/sunset.jpg" alt="Us Watching the Sunset Together">
+                        </div>
+                        <div class="polaroid-caption">
+                            Watching Sunsets
+                        </div>
+                        <p class="polaroid-desc">
+                            Every evening, while our bodies touch each other.
+                        </p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/walk.jpg" alt="Midnight walk together">
+                        </div>
+                        <div class="polaroid-caption">
+                            Midnight Walks
+                        </div>
+                        <p class="polaroid-desc">Walking under the stars while holding hands.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/stargazing.jpg" alt="Stargazing together">
+                        </div>
+                        <div class="polaroid-caption">Stargazing</div>
+                        <p class="polaroid-desc">Stargazing & deep talks, just like we always do.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/hug.jpg" alt="Our First Hug">
+                        </div>
+                        <div class="polaroid-caption">Our First Hug</div>
+                        <p class="polaroid-desc">The moment we knew that the wait was over, and we couldn't let go of THAT hug easily.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/look.jpg" alt="The way I look at you">
+                        </div>
+                        <div class="polaroid-caption">Moments when our eyes meet</div>
+                        <p class="polaroid-desc">Our eyes speak to each other like they have their own language.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/movie.jpg" alt="Couch Cuddles & Movie Nights">
+                        </div>
+                        <div class="polaroid-caption">Movie Nights</div>
+                        <p class="polaroid-desc">Hugs and kisses while watching our favorite movie.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/laugh.jpg" alt="Laughing at Silly Things">
+                        </div>
+                        <div class="polaroid-caption">Laughing together</div>
+                        <p class="polaroid-desc">Laughing together while I look into your eyes, telling myself how lucky I am to have you and how you make me smile.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/eat.jpg" alt="First date at a restaurant">
+                        </div>
+                        <div class="polaroid-caption">Eating Together</div>
+                        <p class="polaroid-desc">Eating together for the first time and feeding each other.</p>
+                    </div>
+                    <div class="polaroid-card" data-tilt>
+                        <div class="polaroid-image">
+                            <img src="assets/images/travel.jpg" alt="Traveling Together">
+                        </div>
+                        <div class="polaroid-caption">Traveling Together</div>
+                        <p class="polaroid-desc">Traveling together to the places we've once mentioned.</p>
+                    </div>
+                </div>
+
+                <button class="replay-btn" id="replayBtn">start over ♡</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Music Toggle -->
+    <button id="musicToggle" class="music-toggle">♫</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
